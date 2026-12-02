@@ -10,14 +10,14 @@ public class majorityElement {
 
         for (int num : nums) {
 
-            if (count == 0) {
+            if (count == 0) { // count == 0 -> Choose a new candidate
                 candidate = num;
             }
 
-            if (num == candidate) {
+            if (num == candidate) {  // num == candidate -> count++ incease votes
                 count++;
             } else {
-                count--;
+                count--;  // count-- -> decrease votes
             }
         }
 
