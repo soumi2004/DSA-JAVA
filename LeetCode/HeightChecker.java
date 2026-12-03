@@ -8,10 +8,10 @@ public class HeightChecker {
     public static int heightChecker(int[] heights) {
 
         // Make a copy of the original array
-        int[] expected = heights.clone();
+        int[] expected = heights.clone(); //  heights.clone() - Creates a copy of the original array
 
         // Sort the copied array
-        Arrays.sort(expected);
+        Arrays.sort(expected); // Arrays.sort(expected) - Sorts the copied array
 
         // Count mismatched positions
         int count = 0;
